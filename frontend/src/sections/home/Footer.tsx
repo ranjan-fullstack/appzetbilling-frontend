@@ -137,7 +137,7 @@ function Footer() {
 
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
           {legalLinks.map((link) => (
-            <a key={link} href="#home" className="hover:text-blue-400 transition">
+            <a key={link} href={link === "Privacy Policy" ? "/privacy-policy" : "#home"} className="hover:text-blue-400 transition">
               {link}
             </a>
           ))}
